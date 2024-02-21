@@ -1,5 +1,3 @@
-# 🇷🇺 Начало работы с VKGo
-
 ![preview](https://raw.githubusercontent.com/botscommunity/vkgo/master/preview.png)
 
 ## Инициализация клиента
