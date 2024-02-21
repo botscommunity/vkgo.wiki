@@ -1,5 +1,3 @@
-# 🇷🇺 Подключение к LongPoll API VKGo
-
 ![image](https://github.com/botscommunity/vkgo/assets/104167738/02082296-c1e2-4103-b12d-a10c25419a4d)
 
 ## Что такое LongPoll?
